@@ -2,6 +2,10 @@
 
 Output: entry.txt, at most 200 chars. The gate counts characters, not bytes,
 so the read-back check compares the decoded text exactly.
+
+The pitch itself is for the ToastAlarm 3000, a joke toaster that shouts the
+name of your toast, complains about its own noise, and chars breakfast on
+purpose — then the program prints that one line and saves it to entry.txt.
 """
 import os
 

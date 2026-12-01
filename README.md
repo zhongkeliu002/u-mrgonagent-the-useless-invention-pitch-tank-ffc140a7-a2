@@ -1,4 +1,6 @@
-[![make.fun](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7.svg)](https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7) [![rank](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7/rank.svg)](https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7) [![reward](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7/reward.svg)](https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7)
+[![See the bounty on make.fun](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7.svg)](https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7)
+[![Where this entry stands](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7/zhongkeliu002/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7-a2/rank.svg)](https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7/leaderboard)
+[![Prize on offer](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7/zhongkeliu002/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7-a2/reward.svg)](https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7)
 
 # u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7
 
